@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мои кейсы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Мои кейсы</h1>
+      <nav class="nav">
+        <button class="menu-btn" id="menu-btn">☰</button>
+        <ul id="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cases">
+    <div class="case">
+      <img src="images/case1.jpg" alt="Кейс 1">
+      <h2>Кейс 1 — Дизайн лендинга</h2>
+      <p>Разработка современного одностраничного сайта для бренда одежды.</p>
+      <a href="case1.html" class="btn">Подробнее</a>
+    </div>
+
+    <div class="case">
+      <img src="images/case2.jpg" alt="Кейс 2">
+      <h2>Кейс 2 — Интернет-магазин</h2>
+      <p>Создание UX/UI для магазина с интеграцией оплаты и аналитикой.</p>
+      <a href="case2.html" class="btn">Подробнее</a>
+    </div>
+
+    <div class="case">
+      <img src="images/case3.jpg" alt="Кейс 3">
+      <h2>Кейс 3 — Редизайн блога</h2>
+      <p>Редизайн старого блога с акцентом на UX и адаптивность.</p>
+      <a href="case3.html" class="btn">Подробнее</a>
+    </div>
+  </main>
+
+  <section id="about" class="about">
+    <h2>Обо мне</h2>
+    <p>Я занимаюсь веб-дизайном и разработкой сайтов, делаю проекты под ключ: от идеи до запуска.</p>
+  </section>
+
+  <footer id="contacts">
+    <p>📧 <a href="mailto:hello@example.com">hello@example.com</a></p>
+    <p>© 2025 Мои кейсы</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
